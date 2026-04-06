@@ -33,7 +33,7 @@ console.log(data.products)
 
   return (
     <div>
-      <h1>🥗 FoodFacts</h1>
+      <h1>🥗 FoodFacts App</h1>
 
       <SearchBar onSearch={handleSearch} />
 
